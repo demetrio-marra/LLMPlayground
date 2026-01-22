@@ -1,0 +1,13 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+.vs/**
+obj/**
+bin/**
+*.user
+/appsettings.MyCompany.json
+/appsettings.Fireworks.json
+/appsettings.HuggingFace.json
+/appsettings.Ollama.json
+/appsettings.Together.json

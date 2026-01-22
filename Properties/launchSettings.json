@@ -1,0 +1,34 @@
+{
+  "profiles": {
+    "MyCompany": {
+      "commandName": "Project",
+      "environmentVariables": {
+        "DOTNET_ENVIRONMENT": "MyCompany"
+      }
+    },
+    "Fireworks": {
+      "commandName": "Project",
+      "environmentVariables": {
+        "DOTNET_ENVIRONMENT": "Fireworks"
+      }
+    },
+    "Together": {
+      "commandName": "Project",
+      "environmentVariables": {
+        "DOTNET_ENVIRONMENT": "Together"
+      }
+    },
+    "Ollama": {
+      "commandName": "Project",
+      "environmentVariables": {
+        "DOTNET_ENVIRONMENT": "Ollama"
+      }
+    },
+    "HuggingFace": {
+      "commandName": "Project",
+      "environmentVariables": {
+        "DOTNET_ENVIRONMENT": "HuggingFace"
+      }
+    }
+  }
+}
